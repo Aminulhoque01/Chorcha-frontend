@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: "Open Sans", "Open Sans";
+  font-weight: 500;
+  font-style: normal;
+}
+
+.clip-wave {
+  clip-path: polygon(0% 0, 0% 80%, 0% 100%, 90% 10%);
+  width: 100%;
+  z-index: 0;
+}
+
+.custom-input {
+  font-family: "Open Sans", "Open Sans"; /* You can change 'Arial' to any font you prefer */
+  font-size: 16px;
+  padding: 8px;
+}
